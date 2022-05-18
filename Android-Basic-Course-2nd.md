@@ -96,8 +96,5 @@ Javaの上位互換
 null safety  
 Scope function  
 
-
-### ボタンを追加しクリックした際に画面を更新するPullRequestを提出
-
 Refs:  
 https://developer.android.com/courses/pathways/android-basics-kotlin-unit-2-pathway-1
